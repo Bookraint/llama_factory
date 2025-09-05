@@ -1,0 +1,34 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   5196  3860 ?        Ss   Sep01   0:00 /bin/bash /usr/local/gemini/runtime
+root          59  0.0  0.0   5844  4580 ?        S    Sep01   0:00 /bin/bash /usr/local/gemini/runtime.d/runtime_entry.sh
+root         105  0.0  0.0   5328  2848 ?        S    Sep01   0:00 /bin/bash /usr/local/gemini/runtime.d/runtime_entry.sh
+root         182  0.0  0.0  12200  4468 ?        Ss   Sep01   0:00 sshd: /usr/sbin/sshd -f /etc/ssh/sshd_config [listener] 0 of 10-100 startups
+root         231  0.0  0.0   5196  2636 ?        S    Sep01   0:00 /bin/bash /usr/local/gemini/plugins/jupyterlab/jupyterlab.sh
+root         232  0.0  0.0 2845272 130108 ?      Sl   Sep01   0:10 /usr/bin/python /usr/local/bin/jupyter-lab --config=/root/.jupyter/jupyter_lab_config.py --ip=0.0.0.0 --port=8888 --no-browser --allow-root --ServerApp.root_dir=/
+root         282  0.0  0.0   5196  3916 ?        S    Sep01   0:00 /bin/bash /usr/local/gemini/runtime.d/user.sh
+root         283  0.0  0.0   3180  1128 ?        S    Sep01   0:00 tee -a /usr/local/gemini/logs/9c36f5ee-d844-4d07-9ccd-31a7eb1ff7d7/user.gemini.all
+root         300  0.0  0.0   3172  1128 ?        S    Sep01   0:00 sleep infinity
+root         523  0.0  0.0   5600  4728 pts/0    Ss+  Sep01   0:00 /bin/bash
+root        1971  0.0  0.0   5600  4668 pts/1    Ss+  Sep01   0:00 /bin/bash
+root       42754  0.0  0.0   4752  3352 ?        S    09:21   0:00 /bin/bash /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-7ac0d743-9109-41ea-975d-ebdf476ac590
+root       42758  0.3  0.0 11871108 157592 ?     Sl   09:21   1:47 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-7ac0d743-9109-41ea-975d-ebdf476ac590
+root       42945  0.4  0.0 1319632 92844 ?       Sl   09:22   1:58 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/out/bootstrap-fork --type=ptyHost --logsPath /root/.vscode-server/data/logs/20250902T012146
+root       92792  0.0  0.0   7708  6224 pts/4    Ss+  10:50   0:00 /usr/bin/zsh -i
+root      108379  0.3  0.0  13256  9880 ?        Ss   11:25   1:18 sshd: root@notty
+root      108390  0.0  0.0   4884  3660 ?        Ss   11:25   0:00 /bin/bash
+root      108408  0.3  0.0 165992 20644 ?        Sl   11:25   1:19 /root/.vscode-server/code-6f17636121051a53c88d3e605c491d22af2ba755 command-shell --cli-data-dir /root/.vscode-server/cli --parent-process-id 108390 --on-host=127.0.0.1 --on-port
+root      108499  0.9  0.0 77356596 922736 ?     Sl   11:25   3:27 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node --dns-result-order=ipv4first /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+root      108510  0.0  0.0 1395908 120260 ?      Sl   11:25   0:14 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/out/bootstrap-fork --type=fileWatcher
+root      110315  0.0  0.0   5752  4788 ?        S    11:27   0:06 /root/.vscode-server/extensions/ms-python.python-2025.12.0-linux-x64/python-env-tools/bin/pet server
+root      110428  0.0  0.0   7644  6160 pts/7    Ss+  11:27   0:00 /usr/bin/zsh -i
+root      110461  3.9  0.4 34021372 8637232 ?    Sl   11:27  14:09 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/extensions/ms-python.vscode-pylance-2025.7.1/dist/server.bundle.js --cancellationReceive=file:6ff7d05d7ebc04475e1169bddb512e62852775cd14 --node-ipc --clientProcessId=108499
+root      133581  0.0  0.0 1034184 80780 ?       Sl   12:35   0:01 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=108499
+root      169913  0.0  0.0  11304  7792 pts/8    Ss+  15:07   0:01 /usr/bin/zsh -i
+root      174505  0.0  0.0  11140  7244 pts/10   Ss   15:15   0:00 /usr/bin/zsh -i
+root      177290  0.0  0.0 1016968 63108 ?       Sl   15:38   0:00 /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node /root/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=108499
+root      185748  0.0  0.0   7820  6472 pts/11   Ss+  16:07   0:00 /usr/bin/zsh -i
+root      185820  0.0  0.0   7756  6324 pts/12   Ss   16:07   0:00 /usr/bin/zsh -i
+root      186492  0.0  0.0  12164  8508 pts/12   S+   16:08   0:00 ssh -v -N -D 8080 root@10.100.165.7
+root      187315  0.5  0.0 11950300 676204 ?     Sl   16:09   0:25 /gemini/space/Transfer_New_20250815/songhuan/miniconda3/envs/llama/bin/python -m ipykernel_launcher --f=/root/.local/share/jupyter/runtime/kernel-v3347c7236f83a3c2e599911878969710ce1828156.json
+root      244654  0.0  0.0   3124  1100 ?        S    17:25   0:00 sleep 180
+root      245960  0.0  0.0   8960  4896 pts/10   R+   17:27   0:00 ps aux

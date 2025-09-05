@@ -1,0 +1,4 @@
+model_name_or_path: /gemini/space/tianshuyu/output/qwen3-8b-full-sft-0902-baseline/checkpoint-2000
+template: default
+infer_backend: huggingface  # choices: [huggingface, vllm, sglang]
+trust_remote_code: true

@@ -1,0 +1,30 @@
+{
+  "qwen_train_data": {
+    "file_name": "/gemini/user/private/data/Megatron_SFT/sft_exp_0901_baseline/examples/qwen_sft_sharegpt.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "sft_0721v1": {
+    "file_name": "/gemini/user/private/data/Megatron_SFT/sft_exp_0901_baseline/sft_data/sft_0721v1.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "dialogue"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  }
+}
